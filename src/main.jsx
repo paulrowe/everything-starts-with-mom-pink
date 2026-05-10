@@ -30,7 +30,7 @@ function App(){
   const [selected, setSelected] = useState(null);
   return <main>
     <div className="petals"><span>✿</span><span>❀</span><span>♡</span><span>✿</span><span>❀</span><span>♡</span></div>
-    <nav><div className="brand"><Flower2 size={20}/> For Mom</div><a href="#story">story</a><a href="#light">shine</a><a href="#because">because of you</a><a href="#letter">letter</a></nav>
+    <nav><div className="brand"><Flower2 size={20}/> For Mama</div><a href="#story">story</a><a href="#light">shine</a><a href="#because">because of you</a><a href="#letter">letter</a></nav>
 
     <section className="hero">
       <div className="heroText">
